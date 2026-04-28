@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Gerenciador de Tarefas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Minhas Tarefas</h1>
+
+  <input type="text" id="inputTarefa" placeholder="Digite uma tarefa..." />
+
+  <div class="filtros">
+    <button onclick="filtrar('todas')">Todas</button>
+    <button onclick="filtrar('pendentes')">Pendentes</button>
+    <button onclick="filtrar('concluidas')">Concluídas</button>
+  </div>
+
+  <ul id="listaTarefas"></ul>
+
+  <p id="contador"></p>
+
+  <button class="limpar" onclick="limparConcluidas()">Limpar concluídas</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
